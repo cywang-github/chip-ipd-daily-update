@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>芯片IPD每日更新 2026-11-28</title>
+<title>芯片IPD每日更新 2026-11-30</title>
 <style>
     :root {
         --bg: #f5f5f5; --card: #fff; --text: #1a1a2e; --muted: #6b7280;
@@ -50,7 +50,7 @@
 <body>
 <div class="topbar">
     <div class="brand">芯片IPD知识库<span>| 每日自动更新</span></div>
-    <div style="font-size:13px;opacity:.7;">2026-11-28</div>
+    <div style="font-size:13px;opacity:.7;">2026-11-30</div>
 </div>
 <div class="container">
     <div class="hero">
@@ -62,30 +62,29 @@
         <h2>六类信息汇总</h2>
         <h3 style="margin-top:24px;">A. 国外公司</h3>
 <ul style="margin-left:20px;">
-<li><span class="tag tag-new">新</span>  Semiconductor Price Increases 2026: 12 Notices Charted | https://globx.eu/blog/buyers-guides/semiconductor-price-increases-2026</li>
-<li>2026年ADI、TI、NXP、Infineon、ST、Microchip共12份涨价通知汇总，含生效日期、涨幅区间与订单锁价规则，显示模拟/功率类供给端进入新一轮调价周期。</li>
-<li><span class="tag tag-new">新</span>  2026年涨价潮延伸至9-10月 | https://www.aetrixelec.com/blog/semiconductor-price-increases-2026-st-nxp-ti-infineon</li>
-<li>ST、NXP、TI、Infineon、onsemi均向客户发出2026年调价通知，且动作延续至Q3末，说明涨价并非一次性而是分批次推进。</li>
-<li><span class="tag tag-ref">更新</span>  NXP自4月1日起对部分产品重新定价 | https://embeddednote.com/en/articles/semiconductor-price-increases-2026/</li>
-<li>市场流传NXP调价函，选定产品4月1日执行新价，反映其定价策略从守份额转向修复毛利。</li>
+<li><span class="tag tag-new">新</span>  Silicon IP for Automotive Applications | Synopsys | https://www.synopsys.com/designware-ip/ip-market-segments/automotive.html</li>
+<li>Synopsys 车规 IP 按 ISO 26262 随机硬件故障与系统性失效流程开发，覆盖 ASIL B/D，可直接支撑 SoC 级 FuSa 评估。对纳芯微的启示：若车规产品线外购接口/存储类 IP，需在供应商评估中要求提供 ASIL 等级声明与 FuSa 开发流程证据。</li>
 </ul>
-<h3 style="margin-top:24px;">E. 标准</h3>
+<h3 style="margin-top:24px;">B. 竞品/行业标准</h3>
 <ul style="margin-left:20px;">
-<li><span class="tag tag-new">新</span>  AEC-Q004《汽车零缺陷框架》首次发布 | http://www.aecouncil.com/AECDocuments.html</li>
-<li>AEC引入面向零缺陷的流程/方法/工具框架，把质量要求从"通过认证"前移到"过程能力"，对车规供应商的体系文档提出新增要求。</li>
-<li><span class="tag tag-new">新</span>  AEC-Q100 Rev-J 变更摘要 | http://www.aecouncil.com/Documents/AEC_Q100_Rev_J_Base_Document.pdf</li>
-<li>Rev-J相对Rev-H（2014版）有实质性修订，需核对测试项与判定准则变化。</li>
-<li><span class="tag tag-new">新</span>  AEC-Q100与ISO 26262的证据边界 | https://semiconinside.com/aec-q100-vs-iso-26262/</li>
-<li>明确可靠性认证不等于功能安全证据，安全相关应用需额外补充FMEDA、安全手册等材料。</li>
+<li><span class="tag tag-ref">更新</span>  Automotive Chip Standards: AEC-Q100 Grades, ASIL A-D | https://www.vlsi.kr/en/automotive-semiconductor-standards-en/</li>
+<li>将车规准入归纳为 AEC-Q100 可靠性认证、ISO 26262 功能安全、IATF 16949 质量体系三个维度，并对比温度等级与 ASIL 硬件度量指标。可作为纳芯微车规产品认证路径与客户沟通材料的参照框架。</li>
+</ul>
+<h3 style="margin-top:24px;">C. 其他（标准解读）</h3>
+<ul style="margin-left:20px;">
+<li><span class="tag tag-new">新</span>  AEC-Q100 vs ISO 26262: Automotive Chip Evidence Explained | https://semiconinside.com/aec-q100-vs-iso-26262/</li>
+<li>明确二者回答不同问题：Q100 解决器件可靠性鉴定，ISO 26262 解决整车安全相关 E/E 功能的开发与评估。可避免公司在客户审核中将两类证据混用。</li>
+<li><span class="tag tag-ref">更新</span>  Q100 Rev J1 官方文档 | http://www.aecouncil.com/files/Documents/AEC+Q100-Rev+J1.pdf</li>
+<li>AEC 官方 Q100 修订版原文，为可靠性鉴定测试项目的基准依据。</li>
 </ul>
     </div>
 
     <div class="section">
         <h2>跨类对比分析</h2>
         <ul style="margin-left:20px;">
-<li>国际大厂2026年集体分批涨价，模拟与车规料号价格中枢上移——国产替代的窗口从"价格优势"转向"供应稳定性+成本可预期"，纳芯微在车规模拟品类具备报价弹性空间。</li>
-<li>AEC-Q004零缺陷框架发布，车规准入门槛从单颗认证转向过程体系——需提前梳理零缺陷相关流程文档，否则后续客户审核会出现材料缺口。</li>
-<li>AEC-Q100 Rev-J落地，旧版测试与判定依据需重新核对——已认证产品可能面临补充测试或文档更新。</li>
+<li>车规标准讨论从“过 Q100”转向“Q100 + ISO 26262 + IATF 16949”三线并重，客户审核证据链要求更完整，纳芯微需按产品 ASIL 目标分别准备可靠性与功能安全两类文档。</li>
+<li>第三方 IP 供应商已公开宣称 FuSa 合规开发流程与 ASIL B/D 覆盖，IP 选型中功能安全资质正成为可比项，采购评估表需新增该维度。</li>
+<li>本轮搜索结果均为标准解读类内容，无法规修订或竞品新品发布，不构成产品路线调整依据。</li>
 </ul>
     </div>
 
@@ -93,18 +92,17 @@
         <h2>纳芯微发展建议</h2>
         <h3 style="margin-top:24px;">P0</h3>
 <ul style="margin-left:20px;">
-<li>核对AEC-Q100 Rev-J与Rev-H差异清单，评估现有车规产品认证是否需补充测试或重发报告 | 高，标准文本公开，内部质量团队即可执行。</li>
-<li>梳理AEC-Q004零缺陷框架要求，比对现有质量体系文档缺口 | 中高，需质量与工艺协同，周期约1-2月。</li>
+<li>梳理车规产品线现有认证证据，按“Q100 可靠性 / ISO 26262 功能安全 / IATF 16949 体系”三类归档并标注覆盖缺口 | 可行性高，内部资料即可完成</li>
+<li>在外购 IP 评估流程中加入 ASIL 等级声明与 FuSa 开发流程证明的索取要求 | 可行性高，仅需修订评估模板</li>
 </ul>
 <h3 style="margin-top:24px;">P1</h3>
 <ul style="margin-left:20px;">
-<li>跟踪TI/ADI/NXP/Infineon 2026年涨价函的具体料号与涨幅，锁定纳芯微可对标的车规隔离/驱动/传感料号清单 | 中，需销售与市场情报配合。</li>
-<li>针对车规客户补充ISO 26262功能安全证据包（FMEDA、安全手册），与Q100认证材料分开管理 | 中，取决于是否有在建安全相关项目。</li>
+<li>以 Q100 Rev J1 原文为基准复核现有鉴定测试项目清单，确认版本一致性 | 可行性中，需测试与质量部门配合</li>
 </ul>
     </div>
 </div>
 <div class="footer">
-    <p>芯片IPD知识库 · 云端自动生成 · 下次更新：2026-11-28 明天 8:30</p>
+    <p>芯片IPD知识库 · 云端自动生成 · 下次更新：2026-11-30 明天 8:30</p>
 </div>
 </body>
 </html>
