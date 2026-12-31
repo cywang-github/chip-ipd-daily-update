@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>芯片IPD每日更新 2026-12-30</title>
+<title>芯片IPD每日更新 2026-12-31</title>
 <style>
     :root {
         --bg: #f5f5f5; --card: #fff; --text: #1a1a2e; --muted: #6b7280;
@@ -50,7 +50,7 @@
 <body>
 <div class="topbar">
     <div class="brand">芯片IPD知识库<span>| 每日自动更新</span></div>
-    <div style="font-size:13px;opacity:.7;">2026-12-30</div>
+    <div style="font-size:13px;opacity:.7;">2026-12-31</div>
 </div>
 <div class="container">
     <div class="hero">
@@ -60,23 +60,34 @@
 
     <div class="section">
         <h2>六类信息汇总</h2>
-        <h3 style="margin-top:24px;">E. 标准</h3>
+        <h3 style="margin-top:24px;">A. 国外公司</h3>
 <ul style="margin-left:20px;">
-<li><span class="tag tag-new">新</span>  AEC-Q100 vs ISO 26262: Automotive Chip Evidence Explained | https://semiconinside.com/aec-q100-vs-iso-26262/</li>
-<li>明确区分两类证据：AEC-Q100 回答"器件可靠性认证"，ISO 26262 回答"整车安全相关E/E功能开发与评估"；通过 Q100 并不等于满足功能安全证据要求，仍需补充安全论证材料。</li>
-<li><span class="tag tag-ref">更新</span>  AEC-Q100 Rev. J: 7 Key Qualification Updates | https://www.istgroup.com/en/tech_20231121-aec-q100-rev/</li>
-<li>归纳 Rev. J（2023）相对 Rev. H 的7项关键变更，是当前车规认证的现行基线（页面日期为2026-12-10，属再发布）。</li>
+<li><span class="tag tag-new">新</span>  NXP 2026年第三轮涨价，2027年1月1日生效 | https://www.semicone.com/article-565.html</li>
+<li>NXP年内三次提价，第三轮未披露幅度与料号清单，成本与交期持续承压。</li>
+<li><span class="tag tag-new">新</span>  2026–2027涨价周期延续至2027年一季度 | https://embeddednote.com/en/articles/semiconductor-price-increases-2026/</li>
+<li>NXP第三份通知与ST 2027年1月涨价函确认涨价周期跨年延续。</li>
+<li><span class="tag tag-ref">更新</span>  12份涨价通知汇总（ADI/TI/NXP/Infineon/ST/Microchip） | https://globx.eu/blog/buyers-guides/semiconductor-price-increases-2026</li>
+<li>含生效日期、涨幅区间与backlog规则，欧洲买家仍可锁价。</li>
 </ul>
-<h3 style="margin-top:24px;">A-D / F</h3>
-<p>本日无可提取的增量内容（ISSCC/Hot Chips/DAC 仅为会议门户或已结束通知，未含可验证的技术细节；ST 比较器页面为常规产品页）。</p>
+<h3 style="margin-top:24px;">E. 标准</h3>
+<ul style="margin-left:20px;">
+<li><span class="tag tag-ref">更新</span>  AEC-Q100与ISO 26262的证据边界 | https://semiconinside.com/aec-q100-vs-iso-26262/</li>
+<li>可靠性认证通过不等于满足功能安全要求，用于安全相关功能仍需补充证据（对纳芯微车规产品安全文档包有直接约束）。</li>
+</ul>
+<h3 style="margin-top:24px;">F. 补充</h3>
+<ul style="margin-left:20px;">
+<li><span class="tag tag-new">新</span>  芯片IPD流程解析：流片成本与长周期下的风险前置 | https://blog.csdn.net/Qnesp/article/details/158652272</li>
+<li>结构化阶段、PDT跨职能团队、技术/商业双评审与异步开发，用于提前识别并化解技术与市场风险。</li>
+</ul>
+<p>其余为旧闻（AEC-Q100 Rev.J 2023年版本、AEC官方文档页面）或会议日程页，无增量。</p>
     </div>
 
     <div class="section">
         <h2>跨类对比分析</h2>
         <ul style="margin-left:20px;">
-<li><b>车规认证与功能安全被明确拆分</b>：客户审厂时会将 Q100 可靠性数据与 ISO 26262 安全证据分开索要；纳芯微需准备两套独立文档包，而非以一份 Q100 报告覆盖。</li>
-<li><b>Rev. J 为现行基线</b>：旧版 Rev. H 数据在客户端可能被要求补充测试项，影响已量产料号的再认证排期。</li>
-<li><b>认证材料本身成为交付物</b>：PPAP、PAT/SYA（Q001/Q002）等统计良率要求被写入客户规格，需前置到测试与量产策划阶段。</li>
+<li>国际大厂2027年一季度仍在涨价且不公开幅度：纳芯微在车规模拟/隔离器件的替代窗口期仍有效，但采购端成本与交期风险同步上升，需锁定关键晶圆与封测产能。</li>
+<li>AEC-Q100与ISO 26262被明确区分：客户对功能安全文档包的要求将提高，不能以可靠性认证替代安全论证，安全相关产品需前置准备证据链。</li>
+<li>NXP未披露的涨价可能引发分配与客户转单：对纳芯微是获取验证机会的窗口，但需在IPD中加快样片—验证—导入节奏以承接需求。</li>
 </ul>
     </div>
 
@@ -84,16 +95,18 @@
         <h2>纳芯微发展建议</h2>
         <h3 style="margin-top:24px;">P0</h3>
 <ul style="margin-left:20px;">
-<li>逐料号梳理 Q100 Rev. J 与 Rev. H 的测试项差异，识别需补测的料号并排期 | 可行性高（标准文本公开，测试项可对照）</li>
+<li>针对涨价与交期，冻结2027年一季度关键晶圆/封测产能并评估采购成本传导 | 可行</li>
+<li>建立车规产品安全证据包清单（可靠性+FMEA/安全论证分离），随产品开发同步产出 | 可行</li>
 </ul>
 <h3 style="margin-top:24px;">P1</h3>
 <ul style="margin-left:20px;">
-<li>建立面向功能安全客户的独立证据模板（安全手册、FMEDA、安全论证），与 Q100 认证包分册管理 | 可行性中（需功能安全团队与质量体系配合）</li>
+<li>面向NXP涨价窗口，选定2-3个高替代潜力的车规料号加速客户端验证 | 可行（受限产能）</li>
+<li>将安全/可靠性证据交付节点嵌入IPD TR评审门 | 可行</li>
 </ul>
     </div>
 </div>
 <div class="footer">
-    <p>芯片IPD知识库 · 云端自动生成 · 下次更新：2026-12-30 明天 8:30</p>
+    <p>芯片IPD知识库 · 云端自动生成 · 下次更新：2026-12-31 明天 8:30</p>
 </div>
 </body>
 </html>
